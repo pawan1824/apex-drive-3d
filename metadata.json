@@ -1,0 +1,6 @@
+{
+  "name": "APEX DRIVE 3D",
+  "description": "Realistic 3D open-world driving simulator featuring physically-based rendering, multi-mode racing, cockpit interiors, and real-time AI webcam hand-gesture steering.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
